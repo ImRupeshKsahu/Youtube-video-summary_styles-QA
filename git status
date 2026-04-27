@@ -1,0 +1,28 @@
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+[1mdiff --git a/README.md b/README.md[m
+[1mindex 8a7ba11..5681825 100644[m
+[1m--- a/README.md[m
+[1m+++ b/README.md[m
+[36m@@ -6,11 +6,22 @@[m [mA Gradio app that fetches YouTube transcripts, generates summaries, and answers[m
+ [m
+ - Supports standard YouTube watch URLs, share URLs, shorts URLs, and embed URLs[m
+ - Summarizes videos with `deepseek-chat` or `deepseek-reasoner`[m
+[32m+[m[32m- Generates summaries in multiple styles: Concise, Detailed, Bullet Points, Key Takeaways, and Chapter Outline[m
+ - Answers questions using a cached video overview plus transcript retrieval[m
+ - Shows evidence moments with timestamped YouTube links and transcript snippets[m
+ - Separates the UI into Summary and Q&A tabs for a smoother workflow[m
+ - Caches transcript processing per video during the app session[m
+ [m
+[32m+[m[32m## Summary Styles[m
+[32m+[m
+[32m+[m[32mThe Summary tab lets you choose how the transcript should be summarized:[m
+[32m+[m
+[32m+[m[32m- `Concise`: Short summary focused on the main points.[m
+[32m+[m[32m- `Detailed`: More complete explanation with important supporting details.[m
+[32m+[m[32m- `Bullet Points`: Scannable bullet-style summary.[m
+[32m+[m[32m- `Key Takeaways`: Main lessons, conclusions, or decisions from the video.[m
+[32m+[m[32m- `Chapter Outline`: Section-style outline of the video flow.[m
+[32m+[m
+ ## Project Structure[m
+ [m
+ ```text[m

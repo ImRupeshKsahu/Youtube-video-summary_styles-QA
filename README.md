@@ -6,10 +6,21 @@ A Gradio app that fetches YouTube transcripts, generates summaries, and answers 
 
 - Supports standard YouTube watch URLs, share URLs, shorts URLs, and embed URLs
 - Summarizes videos with `deepseek-chat` or `deepseek-reasoner`
+- Generates summaries in multiple styles: Concise, Detailed, Bullet Points, Key Takeaways, and Chapter Outline
 - Answers questions using a cached video overview plus transcript retrieval
 - Shows evidence moments with timestamped YouTube links and transcript snippets
 - Separates the UI into Summary and Q&A tabs for a smoother workflow
 - Caches transcript processing per video during the app session
+
+## Summary Styles
+
+The Summary tab lets you choose how the transcript should be summarized:
+
+- `Concise`: Short summary focused on the main points.
+- `Detailed`: More complete explanation with important supporting details.
+- `Bullet Points`: Scannable bullet-style summary.
+- `Key Takeaways`: Main lessons, conclusions, or decisions from the video.
+- `Chapter Outline`: Section-style outline of the video flow.
 
 ## Project Structure
 
